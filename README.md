@@ -2,9 +2,9 @@
 
 Scan your Bee Swarm Simulator hive on Windows, then open it in the [Hivecraft Combo Planner](https://hive-combo-planner.talenteddecor3.chatgpt.site/) to check your bees and plan changes.
 
-## Download v1.2.0
+## Download v1.2.1
 
-[Windows x64 EXE](https://github.com/Hiccup172/hivecraft-macro/releases/download/v1.2.0/Hivecraft-Hive-Builder.exe) · [ZIP with verification tools](https://github.com/Hiccup172/hivecraft-macro/releases/download/v1.2.0/Hivecraft-Hive-Builder-v1.2.0.zip) · [Release notes and SHA-256 hashes](https://github.com/Hiccup172/hivecraft-macro/releases/tag/v1.2.0)
+[Windows x64 EXE](https://github.com/Hiccup172/hivecraft-macro/releases/download/v1.2.1/Hivecraft-Hive-Builder.exe) · [ZIP with verification tools](https://github.com/Hiccup172/hivecraft-macro/releases/download/v1.2.1/Hivecraft-Hive-Builder-v1.2.1.zip) · [Release notes and SHA-256 hashes](https://github.com/Hiccup172/hivecraft-macro/releases/tag/v1.2.1)
 
 Open **Hivecraft-Hive-Builder.exe**. If you downloaded the ZIP, extract it first. No Python installation is needed. The EXE is unsigned. Compare the download's SHA-256 with the release notes to verify file integrity.
 
@@ -24,7 +24,7 @@ Once every bee is confirmed, you can run the advanced scan. If you only need the
 
 1. Keep the same Roblox window and camera angle. Click **Scan & inspect bee details** and return to Roblox. For a faster pass, tick **3× speed for detailed scan** before starting.
 2. Let the macro move the mouse and open Beequip cards. If it pauses for help, close the menu it names, then click **Done**.
-3. Click any red slot in **Current Hive**. Compare **Hover tag** and **Beequip stats** with the detected values. Correct any mistakes, tick **Mark reviewed** and click **Save bee**.
+3. Review purple slots for possible Beequip limit conflicts and red slots for uncertain readings. Click a flagged slot in **Current Hive**. Compare **Hover tag** and **Beequip stats** with the detected values. Correct any mistakes, tick **Mark reviewed** and click **Save bee**.
 
 ### 3. Import the scan into the website
 
